@@ -1,24 +1,21 @@
-# The Fridge Texts at 3AM
+# Not a Unit of Measurement
 
-![competition](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)
-![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/vickyair1/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/vickyair1/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/vickyair1/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/vickyair1/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
-Entry for the [make.fun bounty "The Fridge Texts at 3AM"](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be).
+A one-line text from the fridge at 3am, entered in the make.fun bounty
+[u-jackxyz72-the-fridge-texts-at-3am-9738c6be](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be).
 
-## The line
+## Run
 
-> 3am. 'One spoonful' of ice cream is not a unit of measurement, and that was the serving spoon.
+```sh
+python3 main.py
+```
 
-One line, 94 characters. Everyone has performed this exact piece of
-3am accounting — one modest spoonful, quietly taken with the biggest
-spoon in the drawer — and the fridge, the only witness, corrects the
-record in flat bureaucratic language. The laugh is saved for the last
-three words; nothing is explained.
+This writes the entry — a single line, 94 characters — to
+`/output/entry.txt`.
 
-## How it works
+## License
 
-`main.py` (Python 3, stdlib only, deterministic) assembles the line
-from its setup and punchline parts, validates it against the bounty
-gate (UTF-8, 1–160 characters, not only whitespace, a single line),
-and writes it to `/output/entry.txt`.
+MIT — see [LICENSE](LICENSE).
